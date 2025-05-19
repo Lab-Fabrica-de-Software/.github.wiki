@@ -20,3 +20,20 @@ O commit semântico possui os elementos estruturais abaixo (tipos), que informam
 - `refactor` - Commits do tipo refactor referem-se a mudanças devido a **refatorações que não alterem sua funcionalidade**, como por exemplo, uma alteração no formato como é processada determinada parte da tela, mas que manteve a mesma funcionalidade, ou melhorias de performance devido a um code review.
 - `chore` - Commits do tipo chore indicam **atualizações de tarefas** de build, configurações de administrador, pacotes... como por exemplo adicionar um pacote no gitignore. (Não inclui alterações em código)
 - `ci` - Commits do tipo ci indicam mudanças relacionadas a **integração contínua** (*continuous integration*).
+
+### ☑️ Recomendações
+- Adicione um título consistente com o título do conteúdo;
+- Recomendamos que na primeira linha deve ter no máximo 4 palavras;
+- Para descrever com detalhes, usar a descrição do commit;
+- Usar um emoji no início da mensagem de commit representando sobre o commit;
+- Um link precisa ser adicionado em sua forma mais autêntica, ou seja: sem encurtadores de link e links afiliados;
+
+### 💈 Padrões de emoji
+| Tipo de commit | Emojis | Palavra-chave |
+| :---         |     :---:      |          ---: |
+| Acessibilidade   | ♿ :wheelchair:    |     |
+| Adicionando um teste   | ✅ :white_check_mark:    | test    |
+| Adicionando uma dependência | ➕ :heavy_plus_sign: | build |
+| Alterações de revisão de código | 👌:ok_hand: | style | 
+| Animações e transições | 💫 :dizzy: |     |
+| Bugfix | 🐛 :bug: | fix|     |
