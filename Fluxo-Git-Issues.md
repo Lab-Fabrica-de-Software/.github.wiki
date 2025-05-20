@@ -33,7 +33,7 @@ Você deve reportar:
 
 Veja o link:  
 
-[[Padrões de Commit](https://www.notion.so/Padr-es-de-Commit-1df5d52a81f580f28f45dbeb6ea5b279?pvs=21)]
+[[Padrões de Commit](https://github.com/Lab-Fabrica-de-Software/.github/wiki/Padrões-de-Commit)]
 
 ## 5. Fazer push ao  final do dia ou de uma tarefa
 
