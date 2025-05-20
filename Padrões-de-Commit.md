@@ -31,9 +31,50 @@ O commit semântico possui os elementos estruturais abaixo (tipos), que informam
 ### 💈 Padrões de emoji
 | Tipo de commit | Emojis | Palavra-chave |
 | :---         |     :---:      |          ---: |
-| Acessibilidade   | ♿ :wheelchair:    |     |
-| Adicionando um teste   | ✅ :white_check_mark:    | test    |
-| Adicionando uma dependência | ➕ :heavy_plus_sign: | build |
-| Alterações de revisão de código | 👌:ok_hand: | style | 
-| Animações e transições | 💫 :dizzy: |     |
-| Bugfix | 🐛 :bug: | fix|     |
+| Acessibilidade                  | ♿ \:wheelchair:         |               |
+| Adicionando um teste            | ✅ \:white\_check\_mark: | test          |
+| Adicionando uma dependência     | ➕ \:heavy\_plus\_sign:  | build         |
+| Alterações de revisão de código | 👌 \:ok\_hand:          | style         |
+| Animações e transições          | 💫 \:dizzy:             |               |
+| Bugfix                          | 🐛 \:bug:               | fix           |
+| Comentários                     | 💡 \:bulb:              | docs          |
+| Commit inicial                  | 🎉 \:tada:              | init          |
+| Configuração                    | 🔧 \:wrench:            | chore         |
+| Deploy                          | 🚀 \:rocket:            |               |
+| Documentação                    | 📚 \:books:             | docs
+| Em progresso                    | 🚧 \:construction:      | feat          |
+| Estilização de interface        | 💄 \:lipstick:          | feat          |
+| Infraestrutura                  | 🧱 \:bricks:            | ci            |
+| Lista de ideias (tasks)         | 📝 \:soon:              |               |
+| Mover/Renomear                  | 🚚 \:truck:             | chore         |
+| Novo recurso                    | ✨ \:sparkles:           | feat          |
+| Package.json em JS              | 📦 \:package:           | build         |
+| Performance                     | ⚡️ \:zap:               | perf          |
+| Refatoração                     | ♻️ \:recycle:           | refactor      |
+| Removendo um arquivo            | 🔥 \:fire:              |               |
+| Removendo uma dependência       | ➖ \:heavy\_minus\_sign: | build         |
+| Responsividade                  | 📱 \:iphone:            |               |
+| Revertendo mudanças             | 💥 \:boom:              | fix |
+| Segurança           | 🔒 \:lock:               |               |
+| SEO                 | 🔍 \:mag:                |               |
+| Tag de versão       | 🔖 \:bookmark:           |               |
+| Teste de aprovação  | ☑️ \:heavy\_check\_mark: | test          |
+| Testes              | 🧪 \:test\_tube:         | test          |
+| Texto               | 📝 \:pencil:             |               |
+| Tipagem             | 🏷️ \:label:             |               |
+| Tratamento de erros | 🥅 \:goal\_net:          |               |
+
+### 💻 Exemplos
+| Comando git                                                            | Resultado no GitHub                              |
+| ---------------------------------------------------------------------- | ------------------------------------------------ |
+| `git commit -m ":tada: Commit inicial"`                                | 🎉 Commit inicial                                |
+| `git commit -m ":books: docs: Atualização do README"`                  | 📚 docs: Atualização do README                   |
+| `git commit -m ":bug: fix: Loop infinito na linha 50"`                 | 🐛 fix: Loop infinito na linha 50                |
+| `git commit -m ":sparkles: feat: Pagina de login"`                     | ✨ feat: Página de login                          |
+| `git commit -m ":bricks: ci: Modificação no Dockerfile"`               | 🧱 ci: Modificação no Dockerfile                 |
+| `git commit -m ":recycle: refactor: Passando para arrow functions"`    | ♻️ refactor: Passando para arrow functions       |
+| `git commit -m ":zap: perf: Melhoria no tempo de resposta"`            | ⚡ perf: Melhoria no tempo de resposta            |
+| `git commit -m ":boom: fix: Revertendo mudanças ineficientes"`         | 💥 fix: Revertendo mudanças ineficientes         |
+| `git commit -m ":lipstick: feat: Estilização CSS do formulário"`       | 💄 feat: Estilização CSS do formulário           |
+| `git commit -m ":test_tube: test: Criando novo teste"`                 | 🧪 test: Criando novo teste                      |
+| `git commit -m ":bulb: docs: Comentários sobre a função LoremIpsum()"` | 💡 docs: Comentários sobre a função LoremIpsum() |
