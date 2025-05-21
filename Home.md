@@ -17,5 +17,5 @@ Oferecer uma fonte única de referência para todos os membros do laboratório, 
 * Orientação sobre comunicação, ferramentas e tecnologias utilizadas
 
 # Links Úteis
-* 
-*
+- [Bootcamp Dev Jr](https://bootcampdevjr.com/)
+
