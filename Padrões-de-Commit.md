@@ -4,7 +4,7 @@ Esses commits auxiliarão você e sua equipe a entenderem de forma facilitada qu
 
 Essa identificação ocorre por meio de uma palavra e emoji que identifica se aquele commit realizado se trata de uma alteração de código, atualização de pacotes, documentação, alteração de visual, teste...
 
-## **🦄 Tipo e Descrição**
+## **1. Tipo e Descrição**
 
 O commit semântico possui os elementos estruturais abaixo (tipos), que informam a intenção do seu commit ao utilizador(a) de seu código.
 
@@ -19,14 +19,14 @@ O commit semântico possui os elementos estruturais abaixo (tipos), que informam
 - `chore` - Commits do tipo chore indicam **atualizações de tarefas** de build, configurações de administrador, pacotes... como por exemplo adicionar um pacote no gitignore. (Não inclui alterações em código)
 - `ci` - Commits do tipo ci indicam mudanças relacionadas a **integração contínua** (*continuous integration*).
 
-## ☑️ Recomendações
+## 2. Recomendações
 - Adicione um título consistente com o título do conteúdo;
 - Recomendamos que na primeira linha deve ter no máximo 4 palavras;
 - Para descrever com detalhes, usar a descrição do commit;
 - Usar um emoji no início da mensagem de commit representando sobre o commit;
 - Um link precisa ser adicionado em sua forma mais autêntica, ou seja: sem encurtadores de link e links afiliados;
 
-## 💈 Padrões de emoji
+## 3. Padrões de emoji
 | Tipo de commit | Emojis | Palavra-chave |
 | :---         |     :---:      |          ---: |
 | Acessibilidade                  | ♿ `:wheelchair:`         |               |
@@ -62,7 +62,7 @@ O commit semântico possui os elementos estruturais abaixo (tipos), que informam
 | Tipagem             | 🏷️ `:label:`             |               |
 | Tratamento de erros | 🥅 `:goal_net:`        |               |
 
-## 💻 Exemplos
+## 4. Exemplos
 | Comando git                                                            | Resultado no GitHub                              |
 | ---------------------------------------------------------------------- | ------------------------------------------------ |
 | `git commit -m ":tada: Commit inicial"`                                | 🎉 Commit inicial                                |
