@@ -63,16 +63,17 @@ O commit semântico possui os elementos estruturais abaixo (tipos), que informam
 | Tratamento de erros | 🥅 `:goal_net:`        |               |
 
 ## 4. Exemplos
-| Comando git                                                            | Resultado no GitHub                              |
-| ---------------------------------------------------------------------- | ------------------------------------------------ |
-| `git commit -m ":tada: Commit inicial"`                                | 🎉 Commit inicial                                |
-| `git commit -m ":books: docs: Atualização do README"`                  | 📚 docs: Atualização do README                   |
-| `git commit -m ":bug: fix: Loop infinito na linha 50"`                 | 🐛 fix: Loop infinito na linha 50                |
-| `git commit -m ":sparkles: feat: Pagina de login"`                     | ✨ feat: Página de login                          |
-| `git commit -m ":bricks: ci: Modificação no Dockerfile"`               | 🧱 ci: Modificação no Dockerfile                 |
-| `git commit -m ":recycle: refactor: Passando para arrow functions"`    | ♻️ refactor: Passando para arrow functions       |
-| `git commit -m ":zap: perf: Melhoria no tempo de resposta"`            | ⚡ perf: Melhoria no tempo de resposta            |
-| `git commit -m ":boom: fix: Revertendo mudanças ineficientes"`         | 💥 fix: Revertendo mudanças ineficientes         |
-| `git commit -m ":lipstick: feat: Estilização CSS do formulário"`       | 💄 feat: Estilização CSS do formulário           |
-| `git commit -m ":test_tube: test: Criando novo teste"`                 | 🧪 test: Criando novo teste                      |
-| `git commit -m ":bulb: docs: Comentários sobre a função LoremIpsum()"` | 💡 docs: Comentários sobre a função LoremIpsum() |
+| Git command                                                            | GitHub result                                   |
+| --------------------------------------------------------------------- | ----------------------------------------------- |
+| `git commit -m ":tada: Initial commit"`                               | 🎉 Initial commit                               |
+| `git commit -m ":books: docs: Update README"`                         | 📚 docs: Update README                          |
+| `git commit -m ":bug: fix: Infinite loop on line 50"`                 | 🐛 fix: Infinite loop on line 50                |
+| `git commit -m ":sparkles: feat: Login page"`                         | ✨ feat: Login page                              |
+| `git commit -m ":bricks: ci: Update Dockerfile"`                      | 🧱 ci: Update Dockerfile                         |
+| `git commit -m ":recycle: refactor: Convert to arrow functions"`      | ♻️ refactor: Convert to arrow functions          |
+| `git commit -m ":zap: perf: Improve response time"`                   | ⚡ perf: Improve response time                   |
+| `git commit -m ":boom: fix: Revert inefficient changes"`              | 💥 fix: Revert inefficient changes              |
+| `git commit -m ":lipstick: feat: Style form with CSS"`                | 💄 feat: Style form with CSS                    |
+| `git commit -m ":test_tube: test: Add new test"`                      | 🧪 test: Add new test                           |
+| `git commit -m ":bulb: docs: Comments on LoremIpsum() function"`      | 💡 docs: Comments on LoremIpsum() function      |
+
