@@ -1,5 +1,3 @@
-# Fluxo de trabalho com Git e GitHub Project
-
 ## 1. Iniciar uma nova tarefa
 
 - Fazer o “Assign” da tarefa
