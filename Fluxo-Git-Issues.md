@@ -31,9 +31,7 @@ Você deve reportar:
 
 ## 4. Fazer commits seguindo os padrões de commits:
 
-Veja o link:  
-
-[[Padrões de Commit](https://github.com/Lab-Fabrica-de-Software/.github/wiki/Padrões-de-Commit)]
+Veja o link:  [[Padrões de Commit|https://github.com/Lab-Fabrica-de-Software/.github/wiki/Padrões-de-Commit]] 
 
 ## 5. Fazer push ao  final do dia ou de uma tarefa
 
