@@ -30,7 +30,7 @@ Toque no grupo do seu projeto e depois clique em **"Enviar pedido"** para solici
 <p align="center">
     <img src="https://github.com/user-attachments/assets/eb4bdbe5-ebf0-4ed5-a0e7-37a317be4647" width="250"/>
     <img src="https://github.com/user-attachments/assets/fbcd46fb-59f7-494a-93ee-51111f6c60d7" width="250"/>
-    <img src="https://github.com/user-attachments/assets/7923609e-00a0-4b18-90d6-9109782e3f0f" width="250"/>
+    <img src="https://github.com/user-attachments/assets/3863d083-4f42-4663-90c2-db2fc5673230" width="250"/>
 </p>
 
 ---
