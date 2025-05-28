@@ -38,6 +38,6 @@ Toque no grupo do seu projeto e depois clique em **"Enviar pedido"** para solici
 # Uso do [GitHub Discussions](https://github.com/orgs/Lab-Fabrica-de-Software/discussions)
 O GitHub Discussions é um espaço para compartilhar novidades, propor ideias e criar enquetes sobre os projetos. É o espaço ideal para discutir ideias e fortalecer a colaboração entre todos os membros.
 
-# Servidor no [Discord](#)
+# Servidor no [Discord](https://discord.gg/kmNGP2vENM)
 Participe do nosso servidor oficial no Discord, um espaço dedicado à comunicação por voz, integração entre membros e interação em tempo real. O Discord complementa os canais do WhatsApp e GitHub Discussions, oferecendo uma alternativa dinâmica para colaboração e troca de experiências.
 
