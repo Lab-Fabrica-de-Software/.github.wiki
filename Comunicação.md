@@ -37,7 +37,8 @@ Toque no grupo do seu projeto e depois clique em **"Enviar pedido"** para solici
 
 # Uso do [GitHub Discussions](https://github.com/orgs/Lab-Fabrica-de-Software/discussions)
 O GitHub Discussions é um espaço para compartilhar novidades, propor ideias e criar enquetes sobre os projetos. É o espaço ideal para discutir ideias e fortalecer a colaboração entre todos os membros.
-## Como entrar na comunidade do WhatsApp
+
+## Como usar a aba Discussions
 
 ### 1. Acesse o link pelo computador ou celular
 
