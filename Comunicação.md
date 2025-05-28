@@ -3,11 +3,10 @@ Criamos um grupo oficial no WhatsApp para reunir todos os participantes do Labor
 
 ## Como entrar na comunidade do WhatsApp
 
-
 ### 1. Acesse o link pelo celular
 Dentro da wiki, acesse o link no título, ou [clique aqui.](https://chat.whatsapp.com/HVRjmSdMzMjBAQj8DXPb30)
 <p align="center">
-    <img src="https://github.com/user-attachments/assets/125e2672-c041-42d0-bd06-c4b95dcf3e51" width="250"/>
+    <img src="https://github.com/user-attachments/assets/0d17fc1b-4d91-463f-b83a-de1ffdb71762" width="250"/>
 </p>
 
 ### 2. Dentro do WhatsApp
@@ -16,7 +15,7 @@ Ao abrir o link em um dispositivo móvel, o WhatsApp será iniciado automaticame
 Clique no botão **"Entrar na comunidade"**.
 
 <p align="center">
-    <img src="https://github.com/user-attachments/assets/e0af89db-da8a-4eec-a963-35051a382267" width="250"/>
+    <img src="https://github.com/user-attachments/assets/1717568b-f768-40dc-841e-8ccff20390bc" width="250"/>
 </p>
 
 ### 3. Agora você já está na comunidade
@@ -29,8 +28,8 @@ Clique no botão **"Entrar na comunidade"**.
 Toque no grupo do seu projeto e depois clique em **"Enviar pedido"** para solicitar entrada.
 
 <p align="center">
-    <img src="https://github.com/user-attachments/assets/62d0b104-e1a6-4200-8d19-fa8aac986845" width="250"/>
-    <img src="https://github.com/user-attachments/assets/8a8f2e7b-c594-4fb7-9cb2-2326c33e3f94" width="250"/>
+    <img src="https://github.com/user-attachments/assets/eb4bdbe5-ebf0-4ed5-a0e7-37a317be4647" width="250"/>
+    <img src="https://github.com/user-attachments/assets/fbcd46fb-59f7-494a-93ee-51111f6c60d7" width="250"/>
     <img src="https://github.com/user-attachments/assets/7923609e-00a0-4b18-90d6-9109782e3f0f" width="250"/>
 </p>
 
