@@ -72,6 +72,96 @@ Ao abrir o link ou acessando manualmente a aba Discussions, você verá 4 catego
     <img src="https://github.com/user-attachments/assets/607afd3a-e325-40b9-b479-d36755200457" width="250"/>
 </p>
 
-# Servidor no [Discord](https://discord.gg/kmNGP2vENM)
-Participe do nosso servidor oficial no Discord, um espaço dedicado à comunicação por voz, integração entre membros e interação em tempo real. O Discord complementa os canais do WhatsApp e GitHub Discussions, oferecendo uma alternativa dinâmica para colaboração e troca de experiências.
+---
+
+# Servidor do [Discord](https://discord.gg/kmNGP2vENM)
+Participe do nosso servidor oficial no Discord! Um espaço voltado para comunicação por voz, integração entre membros e colaboração em tempo real. Ele complementa os canais do WhatsApp e GitHub Discussions com uma alternativa mais dinâmica.
+
+
+## Como entrar no servidor do Discord
+
+### 1. Acesse o link de convite
+
+Clique no link no início da página ou [clique aqui](https://discord.gg/kmNGP2vENM) para acessar o servidor.
+
+<p align="center">
+    <img src="https://github.com/user-attachments/assets/d94c3da5-68f9-4920-9e49-ef87b4a2314f" width="250"/>
+</p>
+
+
+### 2. Abrindo o Discord
+
+O Discord será iniciado automaticamente e aparecerá o card de convite. E aparecera um card de convite, aperte em **"Configurações do Servidor"**
+
+
+<p align="center">
+    <img src="https://github.com/user-attachments/assets/ab089d76-3b8e-4739-9f18-b07f37abe04f" width="250"/>
+</p>
+
+Clique em **"Aceitar convite"** para prosseguir.
+
+<p align="center">
+    <img src="https://github.com/user-attachments/assets/f0335dfb-15be-485c-bd0e-c3112d776572" width="250"/>
+</p>
+
+
+Escreva seu nome completo no campo de apelido. Exemplo: `Felipe Paterni`.
+
+<p align="center">
+    <img src="https://github.com/user-attachments/assets/3df98f04-cb8e-48c0-9015-932ec30ce1d7" width="250"/>
+</p>
+
+### 3. Acesso inicial
+
+Você entrará como **visitante**, com acesso aos seguintes canais:
+
+- **#boas-vindas** – mensagens de entrada e introdução.
+- **#notícias** – eventos e novidades gerais.
+- **#regras** – leitura obrigatória com normas do servidor.
+<p align="center">
+    <img src="https://github.com/user-attachments/assets/d230ca69-b6b6-4bf9-9faf-0dc0a962a9b2" width="250"/>
+</p>
+
+Para acessar os demais canais, peça a um administrador para te adicionar ao seu grupo e cargo correspondente.
+
+### 5. Dentro de uma equipe e com cargo
+
+Após entrar no servidor, um administrador irá te atribuir 3 **cargos**:
+
+* **Grupo** (por exemplo: Equipe 1, Equipe 2…)
+* **Função** (Desenvolvedor, Designer, Scrum Master…)
+* **Membro** (confirma que você faz parte da Fábrica)
+
+<p align="center">
+    <img src="https://github.com/user-attachments/assets/b39a0c42-285a-41ea-ad3d-87717ca2a041" width="300"/>
+</p>
+
+Com esses cargos, você terá acesso a canais internos da Fábrica de Software:
+<p align="center">
+    <img src="https://github.com/user-attachments/assets/8691678a-7555-49c4-a6ae-f987d6954ca0" width="300"/>
+</p>
+
+#### Informações
+
+* **#avisos** – Comunicados importantes da equipe de gestão.
+
+#### Chats
+
+* **#chat-geral** – Canal principal para conversa entre todos.
+* **#dúvidas** – Para tirar dúvidas com outros membros.
+* **#descontração** – Espaço para conversas leves e interações fora do contexto de trabalho.
+* **#música-do-bot** – Controle do bot de música para os canais de voz.
+
+#### Canais de voz
+
+* **Canal geral** – Reuniões ou conversas entre equipes.
+* **Trabalhando 1, 2, 3** – Ambientes para concentração em tarefas.
+* **Reuniões** – Reservado para encontros formais.
+* **Bate-papo livre** – Espaço informal para socialização.
+* **AFK** – Canal automático para quem está inativo.
+
+#### Canais de cada grupo
+ acesso restrito conforme função
+
+* **#comunicação**, **#reuniões**, **#trabalhando** – usados pela gestão da Fábrica.
 
