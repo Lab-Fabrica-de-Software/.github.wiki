@@ -42,7 +42,7 @@ O GitHub Discussions é um espaço para compartilhar novidades, propor ideias e 
 
 ### 1. Acesse o link pelo computador ou celular
 
-Abra a wiki pelo navegador. Dentro da wiki, clique no link com o título do seu projeto ou [clique aqui](https://github.com/orgs/Lab-Fabrica-de-Software/discussions)
+Abra a wiki pelo navegador. Dentro da wiki, clique no link no título ou [clique aqui](https://github.com/orgs/Lab-Fabrica-de-Software/discussions)
 <p align="center">
     <img src="https://github.com/user-attachments/assets/15b8c62e-7529-4af6-8e29-3ada1e2fd906" width="250"/>
     <img src="https://github.com/user-attachments/assets/3d6390bb-fdc6-4ddb-8e78-80eb98cdf347" width="550"/>
