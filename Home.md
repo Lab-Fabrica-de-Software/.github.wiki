@@ -1,6 +1,4 @@
-<p align="center"> 
-  <img src="https://conceito.de/wp-content/uploads/2014/03/interroga%C3%A7%C3%A3o-280x300.png" alt="Logo da organização" width="200" height="165"> 
-</p>
+![Wiki](https://github.com/user-attachments/assets/44120540-8b41-4199-b430-97bf2281cd2f)
 
 # Apresentação da Organização
 
