@@ -2,7 +2,7 @@
 
 # Apresentação da Organização
 
-O **Laboratório Fábrica de Software** é um ambiente de prática profissional para alunos da FATEC. Desenvolvemos projetos reais, colaboramos em equipe e aplicamos metodologias ágeis, proporcionando experiência prática e preparando cada membro para o mercado de trabalho.
+O **Laboratório Fábrica de Software** é um ambiente de prática profissional para alunos de ensino técnico e superior. Desenvolvemos projetos reais, colaboramos em equipe e aplicamos metodologias ágeis, proporcionando experiência prática e preparando cada membro para o mercado de trabalho.
 
 Esta Wiki centraliza informações operacionais, técnicas e organizacionais de forma acessível e padronizada.
 
