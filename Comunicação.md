@@ -117,11 +117,13 @@ Clique em **"Aceitar convite"** para prosseguir.
 
 Você entrará como **visitante**, com acesso aos seguintes canais:
 
-- **#boas-vindas** – mensagens de entrada e introdução.
-- **#notícias** – eventos e novidades gerais.
-- **#regras** – leitura obrigatória com normas do servidor.
+* **regras** - Regras básicas de conduta, leitura obrigatória com normas do servidor.
+* **#boas-vindas** – Canal de entrada com mensagens automáticas e guias iniciais.
+* **#notícias** - Novidades gerais e comunicados públicos.
+* **Saguão Central** – Canal de voz para recepção e interação inicial com visitantes.
+
 <p align="center">
-    <img src="https://github.com/user-attachments/assets/d230ca69-b6b6-4bf9-9faf-0dc0a962a9b2" width="250"/>
+    <img src="https://github.com/user-attachments/assets/1ce18c0c-db29-4fb1-9158-8a0c7760d47d" width="250"/>
 </p>
 
 Para acessar os demais canais, peça a um administrador para te adicionar ao seu grupo e cargo correspondente.
@@ -140,13 +142,14 @@ Após entrar no servidor, um administrador irá te atribuir 3 **cargos**:
 
 Com esses cargos, você terá acesso a canais internos da Fábrica de Software:
 <p align="center">
- <img src="https://github.com/user-attachments/assets/053998c7-af34-4127-a6f4-eddc9fa763e4" width="300"/>
+ <img src="https://github.com/user-attachments/assets/ef71d650-7bf6-402c-a60e-ac5fabd53f16" width="300"/>
 </p>
+
 
 #### Informações
 
 * **#avisos** – Comunicados importantes da equipe de gestão.
-* **regras** - Regras básicas de conduta, leitura obrigatória com normas do servidor.
+
 #### Chats
 
 * **#chat-geral** – Canal principal para conversa entre todos.
