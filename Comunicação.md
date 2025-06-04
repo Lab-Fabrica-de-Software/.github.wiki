@@ -74,7 +74,7 @@ Ao abrir o link ou acessando manualmente a aba Discussions, você verá 4 catego
 
 ---
 
-# Servidor do [Discord](https://discord.gg/kmNGP2vENM)
+# Servidor do [Discord](https://discord.gg/caPTw4cSAr)
 Participe do nosso servidor oficial no Discord! Um espaço voltado para comunicação por voz, integração entre membros e colaboração em tempo real. Ele complementa os canais do WhatsApp e GitHub Discussions com uma alternativa mais dinâmica.
 
 
@@ -82,7 +82,7 @@ Participe do nosso servidor oficial no Discord! Um espaço voltado para comunica
 
 ### 1. Acesse o link de convite
 
-Clique no link no início da página ou [clique aqui](https://discord.gg/kmNGP2vENM) para acessar o servidor.
+Clique no link no início da página ou [clique aqui](https://discord.gg/caPTw4cSAr) para acessar o servidor.
 
 <p align="center">
     <img src="https://github.com/user-attachments/assets/d94c3da5-68f9-4920-9e49-ef87b4a2314f" width="250"/>
@@ -91,12 +91,19 @@ Clique no link no início da página ou [clique aqui](https://discord.gg/kmNGP2v
 
 ### 2. Abrindo o Discord
 
-O Discord será iniciado automaticamente e aparecerá o card de convite. E aparecera um card de convite, aperte em **"Configurações do Servidor"**
+O Discord será iniciado automaticamente e aparecerá o card de convite, aperte em **"Configurações do Servidor"**
 
 
 <p align="center">
     <img src="https://github.com/user-attachments/assets/ab089d76-3b8e-4739-9f18-b07f37abe04f" width="250"/>
 </p>
+
+Escreva seu nome completo no campo de apelido. Exemplo: `Felipe Paterni`.
+
+<p align="center">
+    <img src="https://github.com/user-attachments/assets/3df98f04-cb8e-48c0-9015-932ec30ce1d7" width="250"/>
+</p>
+
 
 Clique em **"Aceitar convite"** para prosseguir.
 
@@ -105,11 +112,6 @@ Clique em **"Aceitar convite"** para prosseguir.
 </p>
 
 
-Escreva seu nome completo no campo de apelido. Exemplo: `Felipe Paterni`.
-
-<p align="center">
-    <img src="https://github.com/user-attachments/assets/3df98f04-cb8e-48c0-9015-932ec30ce1d7" width="250"/>
-</p>
 
 ### 3. Acesso inicial
 
@@ -138,19 +140,20 @@ Após entrar no servidor, um administrador irá te atribuir 3 **cargos**:
 
 Com esses cargos, você terá acesso a canais internos da Fábrica de Software:
 <p align="center">
-    <img src="https://github.com/user-attachments/assets/8691678a-7555-49c4-a6ae-f987d6954ca0" width="300"/>
+ <img src="https://github.com/user-attachments/assets/053998c7-af34-4127-a6f4-eddc9fa763e4" width="300"/>
 </p>
 
 #### Informações
 
 * **#avisos** – Comunicados importantes da equipe de gestão.
-
+* **regras** - Regras básicas de conduta, leitura obrigatória com normas do servidor.
 #### Chats
 
 * **#chat-geral** – Canal principal para conversa entre todos.
 * **#dúvidas** – Para tirar dúvidas com outros membros.
 * **#descontração** – Espaço para conversas leves e interações fora do contexto de trabalho.
 * **#música-do-bot** – Controle do bot de música para os canais de voz.
+* **#gravação-de-call** – Canal para gravações de reuniões via bot.
 
 #### Canais de voz
 
