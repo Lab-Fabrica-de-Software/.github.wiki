@@ -1,6 +1,69 @@
 # Figma 
 # Notion 
-# LucidChart 
+
+# [Miro](https://miro.com/welcome/MjkzWEdla3l0RzFLYkJtNWJDQ0E0VVlrU1hjZ3NtNFVSTDQrbUlsS3JVOVpwKzJiV0dDQmlxZTdsZlRpaDMwQ0tXM08yK1pzc3hmbGRNb1JHSzlqM0grdDhmN1VmZ3VyRkdPVW1LY1F1MFIzajNTTTM4UUVNOW1zM0JGNTJJbUZQdGo1ZEV3bUdPQWRZUHQzSGl6V2NBPT0hdjE=?share_link_id=804156073944) 
+É uma ferramenta de **diagramação online**, usada para criar fluxogramas, mapas mentais, diagramas UML e outros tipos de quadros colaborativos.
+
+## Como entrar no Miro da equipe
+
+1. Acesse o link: [Clique aqui para entrar no time](https://miro.com/welcome/MjkzWEdla3l0RzFLYkJtNWJDQ0E0VVlrU1hjZ3NtNFVSTDQrbUlsS3JVOVpwKzJiV0dDQmlxZTdsZlRpaDMwQ0tXM08yK1pzc3hmbGRNb1JHSzlqM0grdDhmN1VmZ3VyRkdPVW1LY1F1MFIzajNTTTM4UUVNOW1zM0JGNTJJbUZQdGo1ZEV3bUdPQWRZUHQzSGl6V2NBPT0hdjE=?share_link_id=804156073944)
+
+2. Caso ainda não tenha uma conta Miro, crie uma gratuitamente usando seu e-mail.
+<p align="center">
+    <img src="https://github.com/user-attachments/assets/4e0265d1-a1ba-4c7e-a78e-f8ce7ba91c1b" width="250"/>
+</p>
+
+3. Após o login, você será adicionado automaticamente ao time **"Laboratório Fábrica de Software"**, para encontra a equipe vá no time atual.
+<p align="center">
+    <img src="https://github.com/user-attachments/assets/a6a5ae8d-4204-4305-a108-9f670af61fc1" width="700"/>
+    <img src="https://github.com/user-attachments/assets/be95615e-d1e2-4adb-a9c1-75683103aea6" width="400"/>
+</p>
+
+4. Selecione o time **"Laboratório Fábrica de Software"**
+
+5. Pronto, agora você esta no time
+<p align="center">
+    <img src="https://github.com/user-attachments/assets/41cefe2b-ac04-47a7-b7f2-9d9e87cf3dda" width="700"/>
+</p>
+
+---
+
+## Como usar
+
+1. Com o time selecionado (verifique no canto superior esquerdo se está em **"Laboratório Fábrica de Software"**):
+   - Vá na navegação da lateral.
+   - E em espaços selecione o espaço do seu projeto/equipe.
+   
+<p align="center">
+    <img src="https://github.com/user-attachments/assets/d3e0d959-16ad-403e-a317-e6fc508510e8" width="200"/>
+</p>
+2. Para abrir um board já existente, clique sobre ele.
+
+3. Para criar um novo:
+   - Clique em **+ Criar novo**.
+   - Escolha um template ou inicie com **Board em branco**.
+
+<p align="center">
+    <img src="https://github.com/user-attachments/assets/91cc474b-a447-491b-849e-468e6da90e33" width="600"/>
+</p>
+
+4. Os principais tipos de diagramas que usamos:
+   - **Diagrama de Atividade**
+   - **Diagrama de Sequência**
+   - **Diagrama de Classe**
+
+<p align="center">
+    <img src="https://github.com/user-attachments/assets/fa6fc454-bb67-4b01-a777-6dfd8fcc8d593" width="600"/>
+</p>
+
+5. Todas as alterações são salvas automaticamente.  
+   Basta fechar o board quando terminar.
+
+---
+
+Em caso de dúvidas, fale com o responsável da equipe.
+
+
 # Codespaces 
 # Postman 
 # Docker 
