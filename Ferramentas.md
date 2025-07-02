@@ -1,5 +1,27 @@
-<!--# Figma -->
-<!--# Notion -->
+# [Figma](https://www.figma.com/team_invite/redeem/FuIDQVyeDuxAHLOuMUXCdQ) 
+O Figma é uma ferramenta de design colaborativo para criação de protótipos, interfaces e layouts. Aqui usamos para documentar e desenvolver o visual dos projetos da equipe.
+
+## Como entrar no time do Figma
+- Clique no link no início da página ou [clique aqui](https://www.figma.com/team_invite/redeem/FuIDQVyeDuxAHLOuMUXCdQ)
+- Faça login com sua conta.
+
+## Abrir o time Laboratório Fábrica de Software
+- No canto superior esquerdo, clique no menu de times.
+- Selecione o time **"Laboratório Fábrica de Software"**.
+
+<p align="center">
+    <img src="https://github.com/user-attachments/assets/942f6368-c580-42e6-b247-ee80d0b999ea" width="250"/>
+</p>
+
+## Acessando projetos do time
+- Com o time correto selecionado, vá até a aba **"All projects"**.
+- Você verá os projetos, abra o projeto da sua equipe.
+
+<p align="center">
+    <img src="https://github.com/user-attachments/assets/ab07a070-c2d6-40cb-a996-2bd729413ba5" width="700"/>
+</p>
+
+---
 
 # [Miro](https://miro.com/welcome/MjkzWEdla3l0RzFLYkJtNWJDQ0E0VVlrU1hjZ3NtNFVSTDQrbUlsS3JVOVpwKzJiV0dDQmlxZTdsZlRpaDMwQ0tXM08yK1pzc3hmbGRNb1JHSzlqM0grdDhmN1VmZ3VyRkdPVW1LY1F1MFIzajNTTTM4UUVNOW1zM0JGNTJJbUZQdGo1ZEV3bUdPQWRZUHQzSGl6V2NBPT0hdjE=?share_link_id=804156073944) 
 É uma ferramenta de **diagramação online**, usada para criar fluxogramas, mapas mentais, diagramas UML e outros tipos de quadros colaborativos.
@@ -13,15 +35,16 @@
     <img src="https://github.com/user-attachments/assets/4e0265d1-a1ba-4c7e-a78e-f8ce7ba91c1b" width="250"/>
 </p>
 
-3. Após o login, você será adicionado automaticamente ao time **"Laboratório Fábrica de Software"**, para encontra a equipe vá no time atual.
+
+3. Após o login, você será adicionado automaticamente ao time **"Laboratório Fábrica de Software"**. Para encontrar a equipe, vá no time atual.
 <p align="center">
     <img src="https://github.com/user-attachments/assets/a6a5ae8d-4204-4305-a108-9f670af61fc1" width="700"/>
     <img src="https://github.com/user-attachments/assets/be95615e-d1e2-4adb-a9c1-75683103aea6" width="400"/>
 </p>
 
-4. Selecione o time **"Laboratório Fábrica de Software"**
+4. Selecione o time **"Laboratório Fábrica de Software"**.
 
-5. Pronto, agora você esta no time
+5. Pronto, agora você está no time.
 <p align="center">
     <img src="https://github.com/user-attachments/assets/41cefe2b-ac04-47a7-b7f2-9d9e87cf3dda" width="700"/>
 </p>
@@ -32,12 +55,14 @@
 
 1. Com o time selecionado (verifique no canto superior esquerdo se está em **"Laboratório Fábrica de Software"**):
    - Vá na navegação da lateral.
-   - E em espaços selecione o espaço do seu projeto/equipe.
+   - E em espaços, selecione o espaço do seu projeto/equipe.
    
 <p align="center">
     <img src="https://github.com/user-attachments/assets/d3e0d959-16ad-403e-a317-e6fc508510e8" width="200"/>
 </p>
+
 2. Para abrir um board já existente, clique sobre ele.
+
 
 3. Para criar um novo:
    - Clique em **+ Criar novo**.
@@ -63,7 +88,7 @@ Em caso de dúvidas, fale com o responsável da equipe.
 
 ---
 
-# Linkedin
+# LinkedIn
 
 Este guia mostra como configurar corretamente seu perfil do LinkedIn para refletir sua participação no **Laboratório Fábrica de Software**.
 
@@ -86,20 +111,17 @@ Este guia mostra como configurar corretamente seu perfil do LinkedIn para reflet
     <img src="https://github.com/user-attachments/assets/60aef667-3c57-4b61-a6ea-78007f8fc50e" width="600"/>
 </p>
 
-
 3. Preencha os campos da seguinte forma:
 
-| Campo               | Valor                              |
-|---------------------|-------------------------------------|
-| **Título**          | Adicione o seu cargo          |
-| **Tipo de emprego** | "Freelance"                           |
-| **Empresa**         | "Laboratório Fábrica de Software"     |
-| **Trabalho atual**  | Marque como ativo                   |
-| **Início**          | Coloque a data de início real       |
-|**Tipo de localidade** | "Híbrido" |
-| **Descrição** | Descreva bem a sua função dentro do Laboratório Fábrica de Software |
-
-
+| Campo                 | Valor                                   |
+|-----------------------|-----------------------------------------|
+| **Título**            | Adicione o seu cargo                    |
+| **Tipo de emprego**   | "Estágio"                               |
+| **Empresa**           | "Laboratório Fábrica de Software"       |
+| **Trabalho atual**    | Marque como ativo                       |
+| **Início**            | Coloque a data de início real           |
+| **Tipo de localidade**| "Híbrido"                               |
+| **Descrição**         | Descreva bem a sua função dentro do Laboratório Fábrica de Software |
 
 ## 💡 Dicas para destacar seu perfil
 
@@ -107,7 +129,6 @@ Este guia mostra como configurar corretamente seu perfil do LinkedIn para reflet
 - Publique na sua rede para compartilhar seu novo cargo.
 
 ---
-
 
 <!--
 # Codespaces 
