@@ -1,5 +1,5 @@
-# Figma 
-# Notion 
+<!--# Figma -->
+<!--# Notion -->
 
 # [Miro](https://miro.com/welcome/MjkzWEdla3l0RzFLYkJtNWJDQ0E0VVlrU1hjZ3NtNFVSTDQrbUlsS3JVOVpwKzJiV0dDQmlxZTdsZlRpaDMwQ0tXM08yK1pzc3hmbGRNb1JHSzlqM0grdDhmN1VmZ3VyRkdPVW1LY1F1MFIzajNTTTM4UUVNOW1zM0JGNTJJbUZQdGo1ZEV3bUdPQWRZUHQzSGl6V2NBPT0hdjE=?share_link_id=804156073944) 
 É uma ferramenta de **diagramação online**, usada para criar fluxogramas, mapas mentais, diagramas UML e outros tipos de quadros colaborativos.
@@ -59,12 +59,58 @@
 5. Todas as alterações são salvas automaticamente.  
    Basta fechar o board quando terminar.
 
----
-
 Em caso de dúvidas, fale com o responsável da equipe.
 
+---
 
+# Linkedin
+
+Este guia mostra como configurar corretamente seu perfil do LinkedIn para refletir sua participação no **Laboratório Fábrica de Software**.
+
+## Atualize seu perfil
+
+1. Acesse seu perfil
+- Vá até [linkedin.com](https://www.linkedin.com/)
+- Clique em **"Eu" > "Ver perfil"**
+
+<p align="center">
+    <img src="https://github.com/user-attachments/assets/4ed64a0e-23d2-494d-ab92-c983897e5e53" width="600"/>
+</p>
+
+2. Adicione uma nova experiência
+
+   - Clique em **Adicionar seção ao perfil**
+   - Selecione **"Experiência"**
+
+<p align="center">
+    <img src="https://github.com/user-attachments/assets/60aef667-3c57-4b61-a6ea-78007f8fc50e" width="600"/>
+</p>
+
+
+3. Preencha os campos da seguinte forma:
+
+| Campo               | Valor                              |
+|---------------------|-------------------------------------|
+| **Título**          | Adicione o seu cargo          |
+| **Tipo de emprego** | "Freelance"                           |
+| **Empresa**         | "Laboratório Fábrica de Software"     |
+| **Trabalho atual**  | Marque como ativo                   |
+| **Início**          | Coloque a data de início real       |
+|**Tipo de localidade** | "Híbrido" |
+| **Descrição** | Descreva bem a sua função dentro do Laboratório Fábrica de Software |
+
+
+
+## 💡 Dicas para destacar seu perfil
+
+- Adicione **tecnologias que você domina** e usa no Laboratório Fábrica de Software em *Competências* (como `Angular`, `Java`, `Git`, etc).
+- Publique na sua rede para compartilhar seu novo cargo.
+
+---
+
+
+<!--
 # Codespaces 
 # Postman 
 # Docker 
-# AWS 
+# AWS -->
