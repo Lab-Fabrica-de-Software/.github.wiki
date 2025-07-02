@@ -21,6 +21,12 @@ O Figma é uma ferramenta de design colaborativo para criação de protótipos, 
     <img src="https://github.com/user-attachments/assets/ab07a070-c2d6-40cb-a996-2bd729413ba5" width="700"/>
 </p>
 
+##  Nunca usou o Figma?
+Se você nunca utilizou o Figma, não se preocupe. A ferramenta é intuitiva e fácil de aprender.
+Recomendamos este tutorial gratuito e direto ao ponto:
+
+[Tutorial Figma - SheisaCreative](https://www.youtube.com/watch?v=-sPE69Dvk-4) - Último acesso 07/2025
+
 ---
 
 # [Miro](https://miro.com/welcome/MjkzWEdla3l0RzFLYkJtNWJDQ0E0VVlrU1hjZ3NtNFVSTDQrbUlsS3JVOVpwKzJiV0dDQmlxZTdsZlRpaDMwQ0tXM08yK1pzc3hmbGRNb1JHSzlqM0grdDhmN1VmZ3VyRkdPVW1LY1F1MFIzajNTTTM4UUVNOW1zM0JGNTJJbUZQdGo1ZEV3bUdPQWRZUHQzSGl6V2NBPT0hdjE=?share_link_id=804156073944) 
@@ -85,6 +91,14 @@ O Figma é uma ferramenta de design colaborativo para criação de protótipos, 
    Basta fechar o board quando terminar.
 
 Em caso de dúvidas, fale com o responsável da equipe.
+
+##  Nunca usou o Miro?
+Se é sua primeira vez usando o Miro, recomendamos começar por um tutorial rápido para entender como funcionam os quadros, ferramentas e colaboração.
+
+Recomendamos este tutorial gratuito e direto ao ponto:
+
+[Tutorial Miro - Paulo Salvatore](https://www.youtube.com/watch?v=zVnrOno1XTk) - Último acesso 07/2025
+
 
 ---
 
