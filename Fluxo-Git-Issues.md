@@ -41,6 +41,6 @@ git push --set-upstream origin enchancement/issue24
 ## 6. Ao finalizar a tarefa:
 
 - Mover a tarefa para a coluna Review
-- Fazer o Pull Request
+- Fazer o Pull Request para a branch dev
 
 ## 7. Verifique depois se o seu pull request foi aceito ou se existem comentários.
