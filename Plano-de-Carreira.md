@@ -1,8 +1,7 @@
 # **Plano de carreira**
 
 ## Trilha de evolução
-
-![Etapas de Integração - Plano de carreira.jpg]()
+![Etapas de Integração - Plano de carreira](https://github.com/user-attachments/assets/8feda2e3-7961-497b-8d55-ce469cc4caa7)
 
 1. **Membro em Treinamento (Trainee):** Fase inicial de aprendizado e adaptação.
 2. **Agente:** Atua em uma das cinco trilhas principais:
