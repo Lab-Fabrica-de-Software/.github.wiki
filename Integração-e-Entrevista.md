@@ -1,7 +1,7 @@
 Este manual orienta novos membros e serve de referência para integrantes atuais da Fábrica de Software. Aqui estão as etapas do processo de ingresso, estrutura organizacional e plano de carreira.
 
 
-## Processo de Ingresso
+# Processo de Ingresso
 
 **Etapas:**
 1. **Divulgação de Vagas e Manifestação de Interesse**
@@ -15,7 +15,7 @@ Este manual orienta novos membros e serve de referência para integrantes atuais
     - Apresentação institucional sobre estrutura e funcionamento da Fábrica de Software.
 
 
-## Entrevista
+# Entrevista
 
 **Etapas:**
 1. Entrevista Pessoal
@@ -23,7 +23,7 @@ Este manual orienta novos membros e serve de referência para integrantes atuais
 3. Dinâmica de Grupo (Opcional)
 4. Fechamento
 
-### Perguntas Gerais (início de cada entrevista)
+## Perguntas Gerais (início de cada entrevista)
 - Por que você gostaria de ingressar (ou subir de cargo) na LFS?
 - Quais áreas você se identifica melhor (ex: Front, Back, UX/UI)?
 - Qual sua disponibilidade semanal?
@@ -31,7 +31,7 @@ Este manual orienta novos membros e serve de referência para integrantes atuais
 
 ---
 
-1. Entrevista Pessoal
+### 1. Entrevista Pessoal
 **Objetivo:** Avaliar interesse, motivações e softskills.
 
 **Abertura:**
@@ -50,7 +50,7 @@ Este manual orienta novos membros e serve de referência para integrantes atuais
 
 ---
 
-2. Entrevista Técnica Simplificada
+### 2. Entrevista Técnica Simplificada
 **Objetivo:** Avaliar nível técnico e potencial de aprendizado.
 
 **Perguntas:**
@@ -63,7 +63,7 @@ Este manual orienta novos membros e serve de referência para integrantes atuais
 
 ---
 
-3. Dinâmica de Grupo (Opcional)
+### 3. Dinâmica de Grupo (Opcional)
 **Objetivo:** Testar colaboração em grupo de forma leve.
 
 **Exemplo de Dinâmica:**
@@ -75,7 +75,7 @@ Este manual orienta novos membros e serve de referência para integrantes atuais
 
 ---
 
-4. Fechamento
+### 4. Fechamento
 **Objetivo:** Concluir o processo com transparência.
 
 **Encerramento:**
@@ -84,11 +84,11 @@ Este manual orienta novos membros e serve de referência para integrantes atuais
 
 ---
 
-### Modelo de Entrevista de Promoção
+## Modelo de Entrevista de Promoção
 
 **Duração:** 30 minutos - 1 hora
 
-1. Entrevista Básica
+### 1. Entrevista Básica
 **Objetivo:** Explorar objetivos e comprometimento do candidato.
 
 **Perguntas:**
@@ -101,7 +101,7 @@ Este manual orienta novos membros e serve de referência para integrantes atuais
 
 ---
 
-2. Entrevista Técnica e Avaliação Comportamental
+### 2. Entrevista Técnica e Avaliação Comportamental
 **Objetivo:** Avaliar flexibilidade, resiliência e resolução de problemas técnicos.
 
 **Perguntas:**
@@ -121,7 +121,7 @@ Este manual orienta novos membros e serve de referência para integrantes atuais
 
 ---
 
-3. Fechamento da Entrevista
+### 3. Fechamento da Entrevista
 **Objetivo:** Encerrar a entrevista de forma transparente e positiva.
 
 **Encerramento:**
@@ -130,6 +130,6 @@ Este manual orienta novos membros e serve de referência para integrantes atuais
 Este manual tem como objetivo orientar novos membros e servir de referência para integrantes atuais da Fábrica de Software. Aqui você encontrará as etapas do processo de ingresso, estrutura organizacional e plano de carreira.
 
 
-### Fechamento Positivo
+## Fechamento Positivo
 
 - "Gostamos bastante de conversar com você hoje. Sabemos que você tem potencial para agregar muito à nossa equipe. Agora, você tem alguma dúvida sobre a vaga ou sobre a LFS? Estamos muito atentos ao seu desenvolvimento e queremos que você se sinta desafiado e realizado."
