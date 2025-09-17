@@ -1,4 +1,8 @@
+**Acesso rápido:**
 
+* [[Lista de emojis para commit|Fluxo-de-Trabalho#2-padrões-de-emoji]]
+
+# Começando uma nova tarefa
 ## 1. Iniciar uma nova tarefa
 
 - Fazer o “Assign” da tarefa
@@ -14,7 +18,7 @@ git checkout dev                        # (faz o checkout do branch dev)
 git pull                                # (atualiza o branch dev)                          
 git checkout -b enhancement/issue23     # (Cria o branch para o issue23)
 ```
-[Mais comandos gits|tecnologias#git]
+[[Mais comandos gits|tecnologias#git]]
 
 ![image](https://github.com/user-attachments/assets/2dad477d-1b8a-4b1b-bcaa-fe45d5e99c8b)
 
@@ -39,7 +43,7 @@ Não esquecer de fazer um push das suas tarefas no final do dia ou quando você 
 ```bash
 git push --set-upstream origin enchancement/issue24
 ```
-[Mais comandos gits|tecnologias#git]
+[[Mais comandos gits|tecnologias#git]]
 
 ## 6. Ao finalizar a tarefa:
 
@@ -51,7 +55,7 @@ git push --set-upstream origin enchancement/issue24
 # Padrões de Commit
 Commits Semânticos seguem a convenção do **Conventional Commits**, facilitando o entendimento das alterações realizadas por meio de mensagens padronizadas com palavras-chave e emojis. Isso torna o histórico de commits mais claro e permite automações.
 
-## **1. Tipo e Descrição**
+## 1. Tipo e Descrição
 
 O commit semântico possui os elementos estruturais abaixo (tipos), que informam a intenção do seu commit ao utilizador(a) de seu código.
 
@@ -123,4 +127,3 @@ O commit semântico possui os elementos estruturais abaixo (tipos), que informam
 | `git commit -m ":lipstick: feat: Style form with CSS"`                | 💄 feat: Style form with CSS                    |
 | `git commit -m ":test_tube: test: Add new test"`                      | 🧪 test: Add new test                           |
 | `git commit -m ":bulb: docs: Comments on LoremIpsum() function"`      | 💡 docs: Comments on LoremIpsum() function      |
-

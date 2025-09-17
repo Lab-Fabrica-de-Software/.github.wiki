@@ -14,12 +14,14 @@ Oferecer uma fonte única de referência para todos os membros do laboratório, 
 * Padronização de processos internos
 * Orientação sobre comunicação, ferramentas e tecnologias utilizadas
 
-
 # Tecnologias utilizadas
+- [[Angular|Tecnologias#Angular]]
+- [[Spring|Tecnologias#Spring]]
+- [[Next.js|Tecnologias#Next.js]]
 
 # Softwares utilizados
-- Figma
-- Miro
-- Notion
+- [[Figma|Ferramentas#figma]]
+- [[Miro|Ferramentas#miro]]
+- [[Notion|Ferramentas#notion]]
 
 
