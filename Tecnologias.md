@@ -172,5 +172,123 @@ git checkout -b enhancement/issue23     # cria branch para a issue23
 
 > Consulte o [[Fluxo de Trabalho|Fluxo-de-Trabalho]] para entender todos os passos de organização com tarefas, issues e PRs.
 
+# 📖 Guia de Uso do Next.js
 
-# Next.js
+## 🎯 Objetivo
+
+Este guia tem como objetivo padronizar e documentar como utilizamos o **Next.js** nos projetos da equipe.
+Aqui você encontrará desde a configuração inicial até as boas práticas de desenvolvimento.
+
+---
+
+## 🚀 Iniciando o Projeto
+
+Criar um novo projeto com:
+
+```bash
+npx create-next-app@latest my-app
+```
+
+Rodar em ambiente local:
+
+```bash
+npm run dev
+```
+
+Build para produção:
+
+```bash
+npm run build
+npm start
+```
+
+---
+
+## 📂 Estrutura do Projeto
+
+Organizamos os diretórios da seguinte forma:
+
+```
+my-app/
+ ├─ public/             # arquivos estáticos (imagens, ícones, fontes)
+ ├─ src/                # código-fonte
+ │   ├─ pages/          # páginas e rotas
+ │   │    ├─ index.js   # rota "/"
+ │   │    └─ api/       # rotas de API internas
+ │   ├─ components/     # componentes reutilizáveis
+ │   ├─ styles/         # estilos globais e CSS modules
+ │   └─ utils/          # funções auxiliares
+ ├─ package.json
+ └─ next.config.js
+```
+
+> 📌 Dica: cada página em `pages/` vira automaticamente uma rota.
+
+---
+
+## ⚡ Comandos Mais Usados
+
+| Ação                | Comando                      |
+| ------------------- | ---------------------------- |
+| Criar novo projeto  | `npx create-next-app my-app` |
+| Rodar localmente    | `npm run dev`                |
+| Build produção      | `npm run build`              |
+| Rodar produção      | `npm start`                  |
+| Linter + Formatador | `npm run lint`               |
+
+---
+
+## 🎨 Estilização
+
+* Utilizamos **CSS Modules** para escopo local de estilos:
+
+  ```jsx
+  import styles from './Home.module.css';
+
+  export default function Home() {
+    return <h1 className={styles.title}>Hello World</h1>;
+  }
+  ```
+* Também é permitido o uso de **Tailwind CSS** quando o projeto exigir velocidade no design.
+
+---
+
+## 🔌 Data Fetching
+
+* **SSG – Static Site Generation**
+
+  ```js
+  export async function getStaticProps() {
+    const data = await fetch('https://api.example.com/data').then(r => r.json());
+    return { props: { data } };
+  }
+  ```
+
+* **SSR – Server Side Rendering**
+
+  ```js
+  export async function getServerSideProps() {
+    const data = await fetch('https://api.example.com/data').then(r => r.json());
+    return { props: { data } };
+  }
+  ```
+
+---
+
+## 🛠️ Extensões Recomendadas (VSCode)
+
+* **ES7+ React/Redux/React-Native snippets** – snippets de código
+* **Prettier - Code formatter** – formatação padronizada
+* **Tailwind CSS IntelliSense** – autocomplete e dicas (quando aplicável)
+* **Next.js snippets** – atalhos específicos
+
+---
+
+## 📦 Boas Práticas
+
+* Criar **componentes reutilizáveis** em `/components`
+* Separar **lógica** em `/utils` quando possível
+* Usar **rotas dinâmicas** (`pages/[id].js`) para páginas dinâmicas
+* Configurar **eslint + prettier** para manter padrão de código
+* Sempre documentar novos componentes e APIs
+
