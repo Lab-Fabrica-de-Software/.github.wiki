@@ -29,7 +29,7 @@ Recomendamos este tutorial gratuito e direto ao ponto:
 
 ---
 
-# [Miro](https://miro.com/welcome/MjkzWEdla3l0RzFLYkJtNWJDQ0E0VVlrU1hjZ3NtNFVSTDQrbUlsS3JVOVpwKzJiV0dDQmlxZTdsZlRpaDMwQ0tXM08yK1pzc3hmbGRNb1JHSzlqM0grdDhmN1VmZ3VyRkdPVW1LY1F1MFIzajNTTTM4UUVNOW1zM0JGNTJJbUZQdGo1ZEV3bUdPQWRZUHQzSGl6V2NBPT0hdjE=?share_link_id=804156073944) 
+# [Miro](https://miro.com/welcome/MjkzWEdla3l0RzFLYkJtNWJDQ0E0VVlrU1hjZ3NtNFVSTDQrbUlsS3JVOVpwKzJiV0dDQmlxZTdsZlRpaDMwQ0tXM08yK1pzc3hmbGRNb1JHSzlqM0grdDhmN1VmZ3VyRkdPVW1LY1F1MFRNQWhsdlRuSG9ocER1UlBKRURQQW9Bd044SHFHaVlWYWk0d3NxeHNmeG9BPT0hdjE=?share_link_id=207847727109) 
 É uma ferramenta de **diagramação online**, usada para criar fluxogramas, mapas mentais, diagramas UML e outros tipos de quadros colaborativos.
 
 ## Como entrar no Miro da equipe
