@@ -15,9 +15,9 @@ Oferecer uma fonte única de referência para todos os membros do laboratório, 
 * Orientação sobre comunicação, ferramentas e tecnologias utilizadas
 
 # Tecnologias utilizadas
-- [[Angular|Tecnologias#Angular]]
-- [[Spring|Tecnologias#Spring]]
-- [[Next.js|Tecnologias#Next.js]]
+- [[Angular|Tecnologias#angular]]
+- [[Spring|Tecnologias#spring]]
+- [[Next.js|Tecnologias#next.js]]
 
 # Softwares utilizados
 - [[Figma|Ferramentas#figma]]
