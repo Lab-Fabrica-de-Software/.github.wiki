@@ -172,16 +172,16 @@ git checkout -b enhancement/issue23     # cria branch para a issue23
 
 > Consulte o [[Fluxo de Trabalho|Fluxo-de-Trabalho]] para entender todos os passos de organização com tarefas, issues e PRs.
 
-# 📖 Guia de Uso do Next.js
+# Guia de Uso do Next.js
 
-## 🎯 Objetivo
+## Objetivo
 
 Este guia tem como objetivo padronizar e documentar como utilizamos o **Next.js** nos projetos da equipe.
 Aqui você encontrará desde a configuração inicial até as boas práticas de desenvolvimento.
 
 ---
 
-## 🚀 Iniciando o Projeto
+## Iniciando o Projeto
 
 Criar um novo projeto com:
 
@@ -204,7 +204,7 @@ npm start
 
 ---
 
-## 📂 Estrutura do Projeto
+## Estrutura do Projeto
 
 Organizamos os diretórios da seguinte forma:
 
@@ -226,7 +226,7 @@ my-app/
 
 ---
 
-## ⚡ Comandos Mais Usados
+## Comandos Mais Usados
 
 | Ação                | Comando                      |
 | ------------------- | ---------------------------- |
@@ -238,7 +238,7 @@ my-app/
 
 ---
 
-## 🎨 Estilização
+## Estilização
 
 * Utilizamos **CSS Modules** para escopo local de estilos:
 
@@ -275,7 +275,7 @@ my-app/
 
 ---
 
-## 🛠️ Extensões Recomendadas (VSCode)
+## Extensões Recomendadas (VSCode)
 
 * **ES7+ React/Redux/React-Native snippets** – snippets de código
 * **Prettier - Code formatter** – formatação padronizada
@@ -284,7 +284,7 @@ my-app/
 
 ---
 
-## 📦 Boas Práticas
+## Boas Práticas
 
 * Criar **componentes reutilizáveis** em `/components`
 * Separar **lógica** em `/utils` quando possível
