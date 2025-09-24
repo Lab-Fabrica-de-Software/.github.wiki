@@ -253,7 +253,7 @@ my-app/
 
 ---
 
-## 🔌 Data Fetching
+## Data Fetching
 
 * **SSG – Static Site Generation**
 
@@ -292,3 +292,66 @@ my-app/
 * Configurar **eslint + prettier** para manter padrão de código
 * Sempre documentar novos componentes e APIs
 
+---
+
+# Storybook
+
+O **Storybook** é uma ferramenta usada para **documentar e testar componentes de interface** de forma isolada. Ele ajuda a visualizar, organizar e validar componentes sem precisar rodar toda a aplicação.
+
+## Instalação
+
+No projeto com React/Next.js, instale o Storybook:
+
+```bash
+npx storybook@latest init
+```
+
+Rodar localmente:
+
+```bash
+npm run storybook
+```
+
+Acessar em: [http://localhost:6006/](http://localhost:6006)
+
+---
+
+## Estrutura no Projeto
+
+Após a instalação, o Storybook cria a pasta `.storybook/` com arquivos de configuração e adiciona exemplos de stories em `src/components`.
+
+```
+my-app/
+ ├─ .storybook/        # configs do storybook
+ ├─ src/
+ │   ├─ components/
+ │   │    ├─ Button.js
+ │   │    └─ Button.stories.js
+```
+
+---
+
+## Criando um Story
+
+Exemplo para `Button`:
+
+```jsx
+// Button.stories.js
+import Button from './Button';
+
+export default {
+  title: 'Components/Button',
+  component: Button,
+};
+
+export const Primary = () => <Button label="Primário" />;
+export const Secondary = () => <Button label="Secundário" />;
+```
+
+---
+
+## Boas Práticas
+
+* Cada componente deve ter pelo menos um **story**.
+* Organizar stories por pastas/temas (`Components`, `Forms`, `Layout`).
+* Usar stories para **testar estados e variações** (ativo,
