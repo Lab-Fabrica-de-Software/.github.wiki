@@ -10,7 +10,13 @@ O objetivo é garantir padronização, organização e consistência entre todos
 
 Os projetos podem ser classificados em:
 
+---
 
+##  Etapas Iniciais do Projeto
+
+1. **Criar repositório** na organização.
+2. **Configurar Project** para gestão de tarefas.
+3. **Rodar inicialização com o `npm init @labfs/init`** para gerar a base do projeto (estrutura de pastas, dependências e arquivos padrão).
 
 ---
 
@@ -44,14 +50,6 @@ Cada repositório deve conter um **Project** para organização das tarefas.
    * `In Progress`
    * `Review`
    * `Done`
-
----
-
-##  Etapas Iniciais do Projeto
-
-1. **Criar repositório** na organização.
-2. **Configurar Project** para gestão de tarefas.
-3. **Rodar inicialização com o `npm init @labfs/init`** para gerar a base do projeto (estrutura de pastas, dependências e arquivos padrão).
 
 ---
 
