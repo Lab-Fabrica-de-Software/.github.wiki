@@ -136,7 +136,7 @@ git config --global --unset user.email
 | `git checkout` | Troca de branch ou versão             | `git checkout -b dev`                                      |
 | `git remote`   | Gerencia repositórios remotos         | `git remote add origin git@github.com:usuario/repositorio` |
 
-## Branchs
+## Branches
 
 ### O que é um Branch?
 
