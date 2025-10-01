@@ -201,6 +201,6 @@ O Notion é uma ferramenta de **organização e documentação colaborativa**. A
 Não se preocupe! O Notion é fácil de aprender.
 Recomendamos este tutorial rápido:
 
-[[📺 Tutorial Notion - Gabs Ferreira](https://www.youtube.com/watch?v=7gHsIHXRd5I)](https://www.youtube.com/watch?v=7gHsIHXRd5I) – Último acesso 07/2025
+[📺 Tutorial Notion - Gabs Ferreira](https://www.youtube.com/watch?v=7gHsIHXRd5I) – Último acesso 07/2025
 
 ---
