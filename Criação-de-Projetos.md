@@ -108,7 +108,7 @@ Esse arquivo alimenta o **site oficial da Fábrica**, exibindo informações sob
   * `completed` → concluído.
   
 * **stacks** → Tecnologias utilizadas (ex: React, Next.js, Tailwind CSS, Node.js).
-* **links** → Links úteis (GitHub, demo, documentação externa, etc.).
+* **links** → Links úteis (documentação externa, parcerias, etc.).
 
 
 ---
