@@ -152,11 +152,6 @@ Este guia mostra como configurar corretamente seu perfil do LinkedIn para reflet
 
 ---
 
-Beleza 👍
-Troquei as imagens quebradas por prints oficiais/demonstrativos do próprio Notion que ficam estáveis no GitHub e documentação pública. Aqui está a versão corrigida:
-
----
-
 # Notion
 
 O Notion é uma ferramenta de **organização e documentação colaborativa**. Aqui usamos para estruturar wikis, documentações de projetos, atas de reunião e planejamento do time.
