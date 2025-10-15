@@ -9,6 +9,12 @@ O objetivo é garantir padronização, organização e consistência entre todos
 ##  Tipos de Projetos
 
 Os projetos podem ser classificados em:
+| Projetos de Software | Descrição | Prioridade | Nível de experiência |
+| --- | --- | --- | --- |
+| Projetos Externos (com cliente) | Projetos de clientes, com prazos e requisitos bem definidas. | Alta | Com experiência previa |
+| Projetos Internos da Fábrica | Projetos feitos com intuído de promover e melhorar o Laboratório Fabrica de software, possuindo requisitos bem definidos. | Média | Iniciante |
+| Projetos Internos (sem cliente) | Projetos com foco em inovação, criados desde a elaboração da ideia. | Baixa | Iniciante |
+
 
 ---
 
