@@ -22,6 +22,5 @@ Oferecer uma fonte única de referência para todos os membros do laboratório, 
 # Softwares utilizados
 - [[Figma|Ferramentas#figma]]
 - [[Miro|Ferramentas#miro]]
-- [[Notion|Ferramentas#notion]]
 
 
