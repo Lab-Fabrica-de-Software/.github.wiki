@@ -14,13 +14,22 @@ Oferecer uma fonte única de referência para todos os membros do laboratório, 
 * Padronização de processos internos
 * Orientação sobre comunicação, ferramentas e tecnologias utilizadas
 
-# Tecnologias utilizadas
+As principais tecnologias adotadas nos projetos são:
+
 - [[Angular|Tecnologias#angular]]
 - [[Spring|Tecnologias#spring]]
-- [[Next.js|Tecnologias#next.js]]
+- [[Node.js|Tecnologias#nodejs]]
+
+A escolha das tecnologias pode variar de acordo com o projeto.
+
+---
 
 # Softwares utilizados
+
+As ferramentas utilizadas no dia a dia incluem:
+
 - [[Figma|Ferramentas#figma]]
 - [[Miro|Ferramentas#miro]]
+- [[GitHub|Ferramentas#github]]
 
 
